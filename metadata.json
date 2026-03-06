@@ -1,0 +1,5 @@
+{
+  "name": "AlgoVisualizer",
+  "description": "An interactive, step-by-step algorithm visualization platform featuring KMP, sorting, and more.",
+  "requestFramePermissions": []
+}
